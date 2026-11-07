@@ -14,3 +14,6 @@ __pycache__/
 
 # Backup output
 *.bak
+
+# Keep original full-size screenshots local; the optimized WebP previews are tracked.
+assets/preview/originals/
