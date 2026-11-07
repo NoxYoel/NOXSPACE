@@ -1,0 +1,32 @@
+{
+    "network": {
+        "interval": 5,
+        "format-wifi": "{icon}",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰖪",
+        "format-icons": ["󰤟", "󰤢", "󰤥", "󰤨"],
+        "tooltip-format-wifi": "{essid} ({signalStrength}%)",
+        "tooltip-format-ethernet": "{ifname} connected",
+        "tooltip-format-disconnected": "Disconnected",
+        "on-click": "nm-connection-editor"
+    },
+
+    "bluetooth": {
+        "interval": 5,
+        "format": "󰂯",
+        "format-disabled": "󰂲",
+        "format-connected": "󰂯 {num_connections}",
+        "format-no-controller": "󰂲",
+        "tooltip-format": "{controller_alias}\n{num_connections} connected",
+        "tooltip-format-connected": "{controller_alias}\n{num_connections} connected:\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}",
+        "on-click": "blueman-manager"
+    },
+
+    "custom/vpn": {
+        "interval": 5,
+        "return-type": "json",
+        "exec": "$HOME/.local/bin/vpn_status.sh",
+        "tooltip": true
+    }
+}

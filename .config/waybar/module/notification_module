@@ -1,0 +1,23 @@
+{
+    "custom/notification": {
+        "tooltip": true,
+        "format": "{icon}",
+        "format-icons": {
+            "notification": "󰂚<span foreground='red'><sup></sup></span>",
+            "none": "󰂚",
+            "dnd-notification": "<span foreground='red'><sup></sup></span>",
+            "dnd-none": "",
+            "inhibited-notification": "󰂚<span foreground='red'><sup></sup></span>",
+            "inhibited-none": "󰂚",
+            "dnd-inhibited-notification": "󰂛<span foreground='red'><sup></sup></span>",
+            "dnd-inhibited-none": ""
+        },
+        "return-type": "json",
+        "exec-if": "command -v notification_backend.sh >/dev/null 2>&1",
+        "exec": "notification_backend.sh status-json",
+        "interval": 2,
+        "on-click": "notification_backend.sh toggle",
+        "on-click-right": "notification_backend.sh dnd",
+        "escape": true
+    }
+}

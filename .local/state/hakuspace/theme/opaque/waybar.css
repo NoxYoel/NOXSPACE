@@ -1,0 +1,28 @@
+.modules-left,
+.modules-center,
+.modules-right {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+#hworkspaces,
+#musics,
+#clocks,
+#utilities,
+#tools,
+#trays,
+#adjusters,
+#monitors {
+    padding: 0;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+window#waybar {
+    background-color: #000000;
+    background: #000000;
+}
+tooltip {
+    background-color: #000000;
+    background: #000000;
+}

@@ -1,0 +1,16 @@
+# Python / editor noise
+__pycache__/
+*.py[cod]
+.DS_Store
+*.swp
+*.swo
+
+# Logs and caches
+*.log
+.cache/
+
+# Machine-local shell state
+.config/fish/fish_variables
+
+# Backup output
+*.bak

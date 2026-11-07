@@ -1,0 +1,12 @@
+{
+  "accent": "#bf6d75",
+  "text": "#d7ddd8",
+  "background": "#0e1110",
+  "surface": "#151917",
+  "surfaceAlt": "#1b211e",
+  "border": "#2a302c",
+  "muted": "#8a938c",
+  "white": "#eef2ee",
+  "fontFamily": "JetBrainsMono Nerd Font",
+  "fontSize": 14
+}

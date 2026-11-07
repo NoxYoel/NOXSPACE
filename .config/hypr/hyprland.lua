@@ -1,0 +1,30 @@
+--      __  __                 __                __
+--     / / / /_  ______  _____/ /___ _____  ____/ /
+--    / /_/ / / / / __ \/ ___/ / __ `/ __ \/ __  /
+--   / __  / /_/ / /_/ / /  / / /_/ / / / / /_/ /
+--  /_/ /_/\__, / .___/_/  /_/\__,_/_/ /_/\__,_/
+--        /____/_/
+
+-------------------------
+--- LOAD CONFIG FILES ---
+-------------------------
+
+require("config/config")
+require("config/autostart")
+require("config/environment")
+require("config/animation")
+require("config/keybinding")
+require("config/rule")
+require("config/layout")
+
+-- User custom config file. Keep personal tweaks here instead of editing the
+-- managed files above.
+local ok, custom = pcall(require, "../../hakucfg/wm/hyprland-custom")
+if not ok then
+    hl.dispatch(hl.dsp.exec_cmd("notify-send 'Hyprland' 'Load custom config failed' -t 5000"))
+end
+
+-- NOXSPACE deliberately does not load HyprMod's generated hyprland-gui.lua.
+-- Its settings and keybinds were folded into config/config.lua,
+-- config/environment.lua, config/keybinding.lua, and config/layout.lua so there
+-- is only one source of truth for the desktop.

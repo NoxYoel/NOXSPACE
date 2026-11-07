@@ -1,0 +1,8 @@
+window {
+    background-color: #000000FF;
+    background-image: none;
+}
+mainbox {
+    background-color: #000000FF;
+    background-image: none;
+}

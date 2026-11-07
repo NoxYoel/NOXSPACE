@@ -1,0 +1,58 @@
+add_newline = true
+
+format = '''
+[╭─●](bold)  $username@$hostname $directory $git_branch$git_status$git_state ●$fill● $cmd_duration $time
+[╰─](bold)$character$nix_shell '''
+
+[fill]
+symbol = '─'
+style = 'bold dimmed'
+
+[character]
+success_symbol = '[▶︎](bold)'
+error_symbol = '[✘](bold red)'
+
+[time]
+disabled = false
+time_format = '%H:%M'
+style = 'bold'
+format = '[󱑎 $time]($style)'
+
+[username]
+format = '[$user]($style)'
+style_root = 'bold red'
+style_user = 'bold'
+show_always = true
+
+[hostname]
+format = '[$ssh_symbol$hostname]($style)'
+ssh_symbol = '󰌾 '
+ssh_only = false
+style = 'bold'
+
+[directory]
+style = 'bold'
+format = '[| 󰝰  $path]($style)'
+truncation_length = 4
+
+[git_branch]
+symbol = '󰊢'
+style = 'blue'
+format = ' [$symbol $branch]($style)'
+
+[git_status]
+style = 'yellow'
+format = ' ([\[$all_status$ahead_behind\]]($style) )'
+
+[git_state]
+style = 'green'
+
+[cmd_duration]
+min_time = 2000
+style = 'bold'
+format = '[󱎫 $duration]($style) 󰧄'
+
+[nix_shell]
+style = 'bold'
+symbol = ' '
+format = 'via [$symbol$state( \($name\))]($style)  '
