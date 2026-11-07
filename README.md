@@ -10,6 +10,7 @@
 [![Fish](https://img.shields.io/badge/Fish-0ea5e9?style=for-the-badge&logo=fishshell&logoColor=white)](https://fishshell.com)
 [![Kitty](https://img.shields.io/badge/Kitty-ec4899?style=for-the-badge&logo=gnometerminal&logoColor=white)](https://sw.kovidgoyal.net/kitty/)
 [![MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Repo size](https://img.shields.io/badge/Repo_size-1.8_MB-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NoxYoel/NOXSPACE)
 
 </div>
 
