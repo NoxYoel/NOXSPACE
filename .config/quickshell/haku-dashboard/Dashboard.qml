@@ -238,11 +238,17 @@ PanelWindow {
     }
 
     function toggleWifi(): void {
-        runAction("wifi", ["nmcli", "radio", "wifi", "toggle"]);
+        const command =
+            "state=$(nmcli -t -f WIFI g 2>/dev/null); " +
+            "if [ \"$state\" = enabled ]; then nmcli radio wifi off; else nmcli radio wifi on; fi";
+        runAction("wifi", ["sh", "-c", command]);
     }
 
     function toggleBluetooth(): void {
-        runAction("bluetooth", ["bluetoothctl", "power", "toggle"]);
+        const command =
+            "if bluetoothctl show 2>/dev/null | grep -q 'Powered: yes'; " +
+            "then bluetoothctl power off; else bluetoothctl power on; fi";
+        runAction("bluetooth", ["sh", "-c", command]);
     }
 
     function toggleDnd(): void {
